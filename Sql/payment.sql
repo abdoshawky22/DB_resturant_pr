@@ -1,6 +1,5 @@
 CREATE TABLE PAYMENT (
-
-Payment_ID INT PRIMARY KEY,
+Payment_ID INT SERIAL PRIMARY KEY,
 Order_ID INT NOT NULL,
 Payment_Method Varchar(100) NOT NULL,
 Payment_Date Date NOT NULL,
