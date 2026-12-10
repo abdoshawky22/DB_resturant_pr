@@ -1,0 +1,15 @@
+CREATE TABLE ORDER_DETAILS(
+
+Order_Detail_ID INT PRIMARY KEY,
+Order_ID INT,
+Item_ID INT,
+
+Quantity INT,
+Unit_Price DECIMAL(10,2),
+
+FOREIGN KEY (Order_ID)
+    REFERENCES ORDERS(Order_ID),
+
+FOREIGN KEY (Item_ID)	
+    REFERENCES MENU_ITEM(Item_ID)
+);
