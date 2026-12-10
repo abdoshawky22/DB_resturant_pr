@@ -1,11 +1,11 @@
 CREATE TABLE ORDERS(
 Order_ID INT PRIMARY KEY,
-Order_Date Date,
-Order_Status Varchar(100),
+Order_Date Date NOT NULL,
+Order_Status Varchar(100) NOT NULL,
 
-Customer_ID INT,
-Employee_ID INT,
-Table_ID INT,
+Customer_ID INT NOT NULL,
+Employee_ID INT NOT NULL,
+Table_ID INT NOT NULL,
 
 FOREIGN KEY (Customer_ID)
     REFERENCES CUSTOMER(Customer_ID),
