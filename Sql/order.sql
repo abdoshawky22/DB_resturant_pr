@@ -1,5 +1,5 @@
 CREATE TABLE ORDERS(
-Order_ID INT PRIMARY KEY,
+Order_ID INT SERIAL PRIMARY KEY,
 Order_Date Date NOT NULL,
 Order_Status Varchar(100) NOT NULL,
 
