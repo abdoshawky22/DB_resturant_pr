@@ -4,7 +4,7 @@ create table menu_item (
     description text,
     price decimal(10,2) not null check (price>0),
     category_id int not null,
-     constraint fk_category
-     foreign key (category_id)
-     references category(category_id)
+    constraint fk_category
+    foreign key (category_id)
+    references category(category_id)
 );
