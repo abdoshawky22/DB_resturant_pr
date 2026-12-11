@@ -1,0 +1,8 @@
+-- select * from resturant; 
+-- select * from category; 
+-- select * from customer; 
+-- select * from employee; 
+-- select * from ORDER_DETAILS; 
+-- select * from order; 
+-- select * from PAYMENT; 
+-- select * from orders ;  

@@ -13,29 +13,29 @@ values
 ('cold drinks');
 insert into customer (full_name,phone,email,address)
 values
-('ahmed mohamed',"01121212121",'ahmed@gmail.com','zayed'),
-('sara ali',"01012121122",'sara@gmail.com','maadi'),
-('omar ebrahim' ,"01142444122",'omar@gmail.com','dokki'),
-('youssef wael' ,"01122333333",'joe@gmail.com','maadi'),
-('medhat mohamed' ,"01122555333",'medhat@gmail.com','6th of october'),
-('gamal tamer' ,"01122767663",'gemy@gmail.com','6th of october'),
-('habiba khaled' ,"01187877873",'habiba@gmail.com','madinty'),
-('sophia mohamed' ,"01122123534",'sophia@gmail.com','6th of october'),
-('wateen mohamed' ,"01234656677",'wateen@gmail.com','6th of october'),
-('moamen sayed' ,"01565454223",'moamen@gmail.com','alexandria'),
-('ream ibrahim' ,"01254332221",'ream@gmail.com','zayed'),
-('amr khaled' ,"01129876563",'amr@gmail.com','maadi'),
-('mazen ahmed' ,"01233578987",'mazen@gmail.com','cairo'),
-('ahmed salem' ,"01233566745",'asalem@gmail.com','zayed');
+('ahmed mohamed','01121212121','ahmed@gmail.com','zayed'),
+('sara ali','01012121122','sara@gmail.com','maadi'),
+('omar ebrahim' ,'01142444122','omar@gmail.com','dokki'),
+('youssef wael' ,'01122333333','joe@gmail.com','maadi'),
+('medhat mohamed' ,'01122555333','medhat@gmail.com','6th of october'),
+('gamal tamer' ,'01122767663','gemy@gmail.com','6th of october'),
+('habiba khaled' ,'01187877873','habiba@gmail.com','madinty'),
+('sophia mohamed' ,'01122123534','sophia@gmail.com','6th of october'),
+('wateen mohamed' ,'01234656677','wateen@gmail.com','6th of october'),
+('moamen sayed' ,'01565454223','moamen@gmail.com','alexandria'),
+('ream ibrahim' ,'01254332221','ream@gmail.com','zayed'),
+('amr khaled' ,'01129876563','amr@gmail.com','maadi'),
+('mazen ahmed' ,'01233578987','mazen@gmail.com','cairo'),
+('ahmed salem' ,'01233566745','asalem@gmail.com','zayed');
 insert into employee (full_name,position,salary,phone,hire_date)
 values
 ('mohamed hassan','manager',25000.00,'01111111111','2021-7-12'),
 ('ahmed el shorbgy','chef',18000.00,'01222222222','2021-12-22'),
-('omar el shabrawy','receptionist',15000.00,'01555555555','2022-5-19'),
+('omar el shabrawy','receptionest',15000.00,'01555555555','2022-5-19'),
 ('wael omar','waiter',10000.00,'01232323232','2023-5-27'),
 ('seif essam','waiter',8000.00,'01111117111','2026-6-7'),
 ('nour ramy','chef',16000.00,'01161111111','2025-7-16'),
-('jomana','chef',17000.00,'01111111111','2024-11-24'),
+('jomana','chef',17000.00,'0111116111','2024-11-24'),
 ('shreif kamel','cleaner',6000.00,'01432111111','2023-2-1'),
 ('ashraf akmal','cleaner',4500.00,'01231111111','2026-9-24');
 insert into menu_item (item_name,description,price,category_id)
